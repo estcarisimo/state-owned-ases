@@ -90,15 +90,15 @@ archived on Zenodo: [10.5281/zenodo.24735044](https://doi.org/10.5281/zenodo.247
 ```python
 from datasets import load_dataset
 
-majority = load_dataset("estcatisimo/state-owned-ases", "majority", split="train")
-minority = load_dataset("estcatisimo/state-owned-ases", "minority", split="train")
+majority = load_dataset("estcarisimo/state-owned-ases", "majority", split="train")
+minority = load_dataset("estcarisimo/state-owned-ases", "minority", split="train")
 ```
 
 ```python
 import pandas as pd
 
 majority = pd.read_parquet(
-    "hf://datasets/estcatisimo/state-owned-ases/state-owned-ases/state_owned_ases.parquet"
+    "hf://datasets/estcarisimo/state-owned-ases/state-owned-ases/state_owned_ases.parquet"
 )
 ```
 

@@ -9,7 +9,7 @@ Changes to the data's content are listed separately from changes to its represen
 ### Added
 
 - Hugging Face mirror: the two Parquet exports are published, unchanged, as the dataset
-  [estcatisimo/state-owned-ases](https://huggingface.co/datasets/estcatisimo/state-owned-ases)
+  [estcarisimo/state-owned-ases](https://huggingface.co/datasets/estcarisimo/state-owned-ases)
   with the configurations `majority` and `minority`. Its dataset card is kept in
   `huggingface/README.md` and opens with the points most likely to be misread (the
   2019–2020 reference period, what "state-owned" means, `ownership_cc` versus
