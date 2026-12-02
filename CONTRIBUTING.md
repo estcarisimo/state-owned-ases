@@ -75,3 +75,15 @@ uvx cffconvert --validate
    `CITATION.cff`, in the same commit. Run `uvx cffconvert --validate`.
 3. Merge, then tag `vX.Y.Z` on `main` and create a GitHub release. The package is not
    published to PyPI.
+4. Zenodo deposits the GitHub release on its own and gives it a new DOI. Check the
+   record's resource type and related works (they come from `.zenodo.json`), then add
+   the version DOI to `CITATION.cff` and the README.
+5. If the Parquet exports or `huggingface/README.md` changed, update the Hugging Face
+   mirror after `hf auth login`:
+
+   ```bash
+   uvx --from huggingface_hub hf upload estcatisimo/state-owned-ases huggingface/README.md README.md --repo-type dataset
+   uvx --from huggingface_hub hf upload estcatisimo/state-owned-ases data/exports . --repo-type dataset --include "*.parquet"
+   ```
+
+   The mirror holds only the dataset card and the two Parquet files.

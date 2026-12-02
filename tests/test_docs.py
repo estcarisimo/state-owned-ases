@@ -6,7 +6,7 @@ import json
 import re
 
 import pytest
-from conftest import ROOT
+from conftest import EXPORTS_DIR, ROOT
 
 from state_owned_ases.manifest import dataset_summary
 from state_owned_ases.schema import COLUMNS, Dataset
@@ -86,3 +86,27 @@ def test_zenodo_metadata_matches_citation_file() -> None:
     ]
     paper_doi = zenodo["related_identifiers"][0]["identifier"]
     assert f"doi: {paper_doi}" in citation
+
+
+def test_hugging_face_card_matches_exports() -> None:
+    """The Hugging Face dataset card repeats counts, checksums and columns from the exports."""
+    card = (ROOT / "huggingface" / "README.md").read_text(encoding="utf-8")
+    manifest = json.loads((EXPORTS_DIR / "MANIFEST.json").read_text(encoding="utf-8"))
+
+    for dataset in manifest["datasets"]:
+        parquet = next(f for f in dataset["files"] if f["format"] == "parquet")
+        assert f"    path: {parquet['path']}\n" in card
+        assert f"| `{parquet['path']}` | `{parquet['sha256']}` |" in card
+        counts = " | ".join(
+            str(dataset[key])
+            for key in (
+                "records",
+                "organizations",
+                "conglomerates",
+                "ownership_countries",
+                "foreign_subsidiary_ases",
+            )
+        )
+        assert f"| {counts} |" in card
+    documented = re.findall(r"^\| `(\w+)` \|", card, re.MULTILINE)
+    assert tuple(documented) == COLUMNS

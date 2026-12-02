@@ -26,6 +26,7 @@ src/state_owned_ases/
   cli.py                   Typer CLI (print only here)
 tools/migrate_legacy.py    provenance: legacy 2021 CSVs (git history) -> canonical
 tests/golden/canonical.json  golden checksums and counts of the canonical data
+huggingface/README.md       dataset card of the Hugging Face mirror (Parquet files only)
 docs/                      MkDocs pages; most content is included from README.md sections
 ```
 
