@@ -1,0 +1,35 @@
+{
+  "title": "State-Owned ASes: ASes of State-Owned Internet Operators",
+  "description": "Archival dataset of Autonomous Systems operated by majority state-owned Internet operators (and a partial list of minority state-owned ones), with the evidence that confirmed state ownership. Ownership reflects June 2019 to November 2020.",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Carisimo, Esteban",
+      "affiliation": "Northwestern University"
+    },
+    {
+      "name": "Gamero-Garrido, Alexander"
+    },
+    {
+      "name": "Snoeren, Alex C."
+    },
+    {
+      "name": "Dainotti, Alberto"
+    }
+  ],
+  "keywords": [
+    "internet measurement",
+    "autonomous systems",
+    "state-owned enterprises",
+    "internet governance"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "doi",
+      "identifier": "10.1145/3487552.3487822",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-conferencepaper"
+    }
+  ]
+}

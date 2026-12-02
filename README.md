@@ -5,6 +5,7 @@ A dataset of the Autonomous Systems (ASes) run by **state-owned Internet operato
 [![CI](https://github.com/estcarisimo/state-owned-ases/actions/workflows/ci.yml/badge.svg)](https://github.com/estcarisimo/state-owned-ases/actions/workflows/ci.yml)
 [![Docs](https://img.shields.io/badge/docs-estcarisimo.github.io%2Fstate--owned--ases-blue.svg)](https://estcarisimo.github.io/state-owned-ases/)
 [![Paper](https://img.shields.io/badge/DOI-10.1145%2F3487552.3487822-informational.svg)](https://doi.org/10.1145/3487552.3487822)
+[![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24735044.svg)](https://doi.org/10.5281/zenodo.24735044)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-yellow.svg)](LICENSE-CODE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
@@ -321,9 +322,17 @@ If you use this dataset, please cite the paper (also in [CITATION.cff](CITATION.
 ```
 <!-- --8<-- [end:bibtex] -->
 
+<!-- --8<-- [start:zenodo] -->
+The dataset is also archived on Zenodo. [10.5281/zenodo.24735044](https://doi.org/10.5281/zenodo.24735044)
+always resolves to the latest archived release, and each release has its own DOI
+(v2.0.0: [10.5281/zenodo.24735045](https://doi.org/10.5281/zenodo.24735045)). Add the
+DOI of the release you used when you need to point to the exact files.
+<!-- --8<-- [end:zenodo] -->
+
 ## 🔗 Related Resources
 
 - **Documentation for agents**: [`llms.txt`](https://estcarisimo.github.io/state-owned-ases/llms.txt) · [`llms-full.txt`](https://estcarisimo.github.io/state-owned-ases/llms-full.txt)
+- **Archive**: [Zenodo](https://doi.org/10.5281/zenodo.24735044), a DOI for every release
 - **Paper**: [ACM Digital Library](https://doi.org/10.1145/3487552.3487822) · [PDF](https://cseweb.ucsd.edu/~snoeren/papers/state-imc21.pdf)
 - **CAIDA AS2Org**: [AS-to-Organization dataset](https://www.caida.org/catalog/datasets/as-organizations/), the source of `org_id`
 - **Freedom House**: [Freedom on the Net](https://freedomhouse.org/report/freedom-net)
