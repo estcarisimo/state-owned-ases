@@ -82,8 +82,8 @@ uvx cffconvert --validate
    mirror after `hf auth login`:
 
    ```bash
-   uvx --from huggingface_hub hf upload estcatisimo/state-owned-ases huggingface/README.md README.md --repo-type dataset
-   uvx --from huggingface_hub hf upload estcatisimo/state-owned-ases data/exports . --repo-type dataset --include "*.parquet"
+   uvx --from huggingface_hub hf upload estcarisimo/state-owned-ases huggingface/README.md README.md --repo-type dataset
+   uvx --from huggingface_hub hf upload estcarisimo/state-owned-ases data/exports . --repo-type dataset --include "*.parquet"
    ```
 
    The mirror holds only the dataset card and the two Parquet files.

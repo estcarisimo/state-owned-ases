@@ -6,7 +6,7 @@ A dataset of the Autonomous Systems (ASes) run by **state-owned Internet operato
 [![Docs](https://img.shields.io/badge/docs-estcarisimo.github.io%2Fstate--owned--ases-blue.svg)](https://estcarisimo.github.io/state-owned-ases/)
 [![Paper](https://img.shields.io/badge/DOI-10.1145%2F3487552.3487822-informational.svg)](https://doi.org/10.1145/3487552.3487822)
 [![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24735044.svg)](https://doi.org/10.5281/zenodo.24735044)
-[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-dataset-ffd21e.svg)](https://huggingface.co/datasets/estcatisimo/state-owned-ases)
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-dataset-ffd21e.svg)](https://huggingface.co/datasets/estcarisimo/state-owned-ases)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-yellow.svg)](LICENSE-CODE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
@@ -49,7 +49,7 @@ cd data/exports && sha256sum -c SHA256SUMS
 ```
 
 The two Parquet files are also mirrored on
-[Hugging Face](https://huggingface.co/datasets/estcatisimo/state-owned-ases), where they
+[Hugging Face](https://huggingface.co/datasets/estcarisimo/state-owned-ases), where they
 can be browsed online and loaded with the `datasets` library. This repository remains
 the source of truth.
 
@@ -339,7 +339,7 @@ DOI of the release you used when you need to point to the exact files.
 
 - **Documentation for agents**: [`llms.txt`](https://estcarisimo.github.io/state-owned-ases/llms.txt) · [`llms-full.txt`](https://estcarisimo.github.io/state-owned-ases/llms-full.txt)
 - **Archive**: [Zenodo](https://doi.org/10.5281/zenodo.24735044), a DOI for every release
-- **Hugging Face**: [estcatisimo/state-owned-ases](https://huggingface.co/datasets/estcatisimo/state-owned-ases), a mirror of the Parquet files with a dataset card
+- **Hugging Face**: [estcarisimo/state-owned-ases](https://huggingface.co/datasets/estcarisimo/state-owned-ases), a mirror of the Parquet files with a dataset card
 - **Paper**: [ACM Digital Library](https://doi.org/10.1145/3487552.3487822) · [PDF](https://cseweb.ucsd.edu/~snoeren/papers/state-imc21.pdf)
 - **CAIDA AS2Org**: [AS-to-Organization dataset](https://www.caida.org/catalog/datasets/as-organizations/), the source of `org_id`
 - **Freedom House**: [Freedom on the Net](https://freedomhouse.org/report/freedom-net)
