@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import re
 
 import pytest
@@ -64,3 +65,24 @@ def test_no_python_blocks_left_unexecuted() -> None:
     for path in DOC_FILES:
         text = path.read_text(encoding="utf-8")
         assert not re.search(r"^\s*```py(?!thon)", text, re.MULTILINE), path
+
+
+def test_zenodo_metadata_matches_citation_file() -> None:
+    """Zenodo reads ``.zenodo.json`` instead of ``CITATION.cff``; they must not drift."""
+    zenodo = json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))
+    citation = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
+    folded = " ".join(citation.split())
+
+    assert zenodo["upload_type"] == "dataset"
+    assert f'title: "{zenodo["title"]}"' in citation
+    assert zenodo["description"] in folded
+    assert f"license: {zenodo['license'].upper()}" in citation
+    for keyword in zenodo["keywords"]:
+        assert f"  - {keyword}\n" in citation
+    top_level_authors = citation.split("repository-code:")[0]
+    names = re.findall(r"family-names: (.+)\n\s+given-names: (.+)\n", top_level_authors)
+    assert [creator["name"] for creator in zenodo["creators"]] == [
+        f"{family}, {given}" for family, given in names
+    ]
+    paper_doi = zenodo["related_identifiers"][0]["identifier"]
+    assert f"doi: {paper_doi}" in citation

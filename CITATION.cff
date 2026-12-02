@@ -19,6 +19,13 @@ authors:
 repository-code: https://github.com/estcarisimo/state-owned-ases
 url: https://estcarisimo.github.io/state-owned-ases/
 license: CC-BY-4.0
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24735044
+    description: "Zenodo archive, all versions (resolves to the latest release)"
+  - type: doi
+    value: 10.5281/zenodo.24735045
+    description: "Zenodo archive of version 2.0.0"
 version: 2.0.0
 date-released: "2026-09-30"
 keywords:
